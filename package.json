@@ -4,7 +4,7 @@
   "description": "WebSQL Database API, implemented for Node using sqlite3",
   "repository": {
     "type": "git",
-    "url": "git://github.com/neighbourhoodie/node-websql.git"
+    "url": "git://github.com/dave-jackson-dev/node-websql.git"
   },
   "bugs": {
     "url": "https://github.com/neighbourhoodie/node-websql/issues"
@@ -85,5 +85,8 @@
   "files": [
     "lib",
     "custom"
-  ]
+  ],
+  "engines": {
+    "node": ">=22.5.0"
+  }
 }
